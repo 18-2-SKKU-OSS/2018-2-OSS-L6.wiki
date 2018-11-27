@@ -1,3 +1,4 @@
+# 2018 2 OSS L6
 ### 팀장
 * 정준식 2013313517 [junsix](https://github.com/junsix) / junsix99@skku.edu
 ### 팀원
