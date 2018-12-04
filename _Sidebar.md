@@ -1,7 +1,11 @@
 * [Home](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L6/wiki)
+
+
 * 활동 내용 정리
   * [팀 활동 내용](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L6/wiki/%ED%8C%80-%ED%99%9C%EB%8F%99%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
   * [개인 활동 내용](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L6/wiki/%EA%B0%9C%EC%9D%B8-%ED%99%9C%EB%8F%99%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
+
+
 * Conventions
   * [Coding](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L6/wiki/%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%B0%8F-Commit-&-Pull-Request-%EC%96%91%EC%8B%9D)
   * [Commit & Full Request](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L6/wiki/Commit-&-Pull-Request-%EC%96%91%EC%8B%9D)
