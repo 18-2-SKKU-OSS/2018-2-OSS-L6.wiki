@@ -15,4 +15,4 @@
    담당: coding convention and commit/pull request guidelines을 위키에 작성 및 소스 관리.
 * 윤응구 2017311656 [yuneg11](https://github.com/yuneg11) / yuneg11@gmail.com
 
-   담당: 프로젝트 진행 상황 체크및 관리.
+   담당: 프로젝트 진행 상황 체크 및 관리, 개발 관련 서브 프로젝트 진행.
